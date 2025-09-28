@@ -1,0 +1,1 @@
+{"name":"Local: Maximize","url":"f:\\CODING\\Code with Vscode\\Codeforces\\Maximize.cpp","tests":[{"id":1752862929048,"input":"7\n10\n7\n21\n100\n2\n1000\n6\n","output":"5\n6\n18\n98\n1\n750\n3\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\CODING\\Code with Vscode\\Codeforces\\Maximize.cpp","group":"local","local":true}

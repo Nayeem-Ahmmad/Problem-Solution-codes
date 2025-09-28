@@ -1,0 +1,1 @@
+{"name":"Local: Lowest_set_bit","url":"f:\\CODING\\Code with Vscode\\Bit mask operation\\.cph\\Lowest_set_bit.cpp","tests":[{"id":1745545006325,"input":"2\n10\n7","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\CODING\\Code with Vscode\\Bit mask operation\\.cph\\Lowest_set_bit.cpp","group":"local","local":true}

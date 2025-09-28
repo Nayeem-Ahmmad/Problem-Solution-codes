@@ -1,0 +1,1 @@
+{"name":"Local: mo's algorithm range sum queries","url":"f:\\Code with Vscode\\Algorithm\\mo's algorithm range sum queries.cpp","tests":[{"id":1728493369724,"input":"3\n1 4 1\n3\n1 1\n1 2\n0 2","output":"4\n5\n6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Algorithm\\mo's algorithm range sum queries.cpp","group":"local","local":true}

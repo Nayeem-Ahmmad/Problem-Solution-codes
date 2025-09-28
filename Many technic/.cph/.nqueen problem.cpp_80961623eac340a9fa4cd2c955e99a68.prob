@@ -1,0 +1,1 @@
+{"name":"Local: nqueen problem","url":"f:\\Code with Vscode\\Many technic\\nqueen problem.cpp","tests":[{"id":1727860064216,"input":"8","output":"Q.......\n....Q...\n.......Q\n.....Q..\n..Q.....\n......Q.\n.Q......\n...Q...."}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Many technic\\nqueen problem.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: BFS algorithm","url":"f:\\Code with Vscode\\Algorithm\\BFS algorithm.cpp","tests":[{"id":1730018600955,"input":"6 5\n1 2\n2 4\n2 5\n1 3\n3 6","output":"1 2 3 4 5 6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Algorithm\\BFS algorithm.cpp","group":"local","local":true}

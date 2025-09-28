@@ -1,0 +1,1 @@
+{"name":"Local: GCD_to_1_east","url":"f:\\Code with Vscode\\General Solution\\GCD_to_1_east.cpp","tests":[{"id":1728489416434,"input":"2\n4 4\n2 3","output":"2 2 3 2\n3 2 2 2\n2 3 2 2\n2 2 2 3\n2 3 3\n3 2 2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\General Solution\\GCD_to_1_east.cpp","group":"local","local":true}

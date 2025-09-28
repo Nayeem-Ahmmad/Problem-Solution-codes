@@ -1,0 +1,1 @@
+{"name":"Local: Merge sort","url":"f:\\Code with Vscode\\Algorithm\\Merge sort.cpp","tests":[{"id":1730353168695,"input":"1\n8\n8 7 6 5 4 3 2 1","output":"1 2 3 4 5 6 7 8 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Algorithm\\Merge sort.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: prefix_sum with an array","url":"f:\\Code with Vscode\\Ad hoc problem\\prefix_sum with an array.cpp","tests":[{"id":1727313077260,"input":"1\n5\n1 2 3 4 5","output":"1 3 6 10 15"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Ad hoc problem\\prefix_sum with an array.cpp","group":"local","local":true}

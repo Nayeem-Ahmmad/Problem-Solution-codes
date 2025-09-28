@@ -1,0 +1,1 @@
+{"name":"Local: set_ith_bit","url":"f:\\CODING\\Code with Vscode\\Bit mask operation\\set_ith_bit.cpp","tests":[{"id":1745544477231,"input":"1\n10","output":"14\r\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\CODING\\Code with Vscode\\Bit mask operation\\set_ith_bit.cpp","group":"local","local":true}

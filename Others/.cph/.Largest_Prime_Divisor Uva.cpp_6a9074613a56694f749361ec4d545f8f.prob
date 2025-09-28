@@ -1,0 +1,1 @@
+{"name":"Local: Largest_Prime_Divisor Uva","url":"f:\\CODING\\Code with Vscode\\Others\\Largest_Prime_Divisor Uva.cpp","tests":[{"id":1733074142412,"input":"2\n6\n100\n16\n-16\n0","output":"-1\n3\n5\n-1\n-1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\CODING\\Code with Vscode\\Others\\Largest_Prime_Divisor Uva.cpp","group":"local","local":true}

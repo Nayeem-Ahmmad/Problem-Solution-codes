@@ -1,0 +1,1 @@
+{"name":"Local: 2D array prefix sum","url":"f:\\Code with Vscode\\Ad hoc problem\\2D array prefix sum.cpp","tests":[{"id":1727314525127,"input":"1\n3\n1 2 3\n4 5 6\n7 8 9","output":"1 3 6\n5 12 21\n12 27 45"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Ad hoc problem\\2D array prefix sum.cpp","group":"local","local":true}

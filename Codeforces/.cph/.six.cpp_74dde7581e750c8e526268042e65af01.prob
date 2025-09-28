@@ -1,0 +1,1 @@
+{"name":"Local: six","url":"f:\\CODING\\Code with Vscode\\Codeforces\\six.cpp","tests":[{"id":1757695371207,"input":"3\n3 2 0\n000\n5 -2 5\n11001\n6 1 -4\n100111\n","output":"6\n15\n-2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\CODING\\Code with Vscode\\Codeforces\\six.cpp","group":"local","local":true}

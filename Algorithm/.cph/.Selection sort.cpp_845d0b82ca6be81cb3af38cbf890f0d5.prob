@@ -1,0 +1,1 @@
+{"name":"Local: Selection sort","url":"f:\\Code with Vscode\\Algorithm\\Selection sort.cpp","tests":[{"id":1730020551147,"input":"9\n12 45 62 15 1 2 3 4 5","output":"1 2 3 4 5 12 15 45 62"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Algorithm\\Selection sort.cpp","group":"local","local":true}

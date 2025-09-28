@@ -1,0 +1,1 @@
+{"name":"Local: fricational knapsack","url":"f:\\Code with Vscode\\Many technic\\fricational knapsack.cpp","tests":[{"id":1727861705314,"input":"7 15\n12 3\n5 1\n16 4\n7 2\n9 9\n11 4\n6 3","output":"53"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Code with Vscode\\Many technic\\fricational knapsack.cpp","group":"local","local":true}
